@@ -86,6 +86,14 @@ export class TeachingComponent {
 
     mentorship: TeachingEntry[] = [
         {
+            title: 'Directed Research Program Mentor',
+            subtitle: 'University of Waterloo Women in Mathematics · Winter 2027',
+            description: [
+                'I will be a co-mentor with John Smith on the project "Design and Functionality Improvements for SageMath."'
+            ],
+            links: []
+        },
+        {
             title: 'Directed Reading Program Mentor',
             subtitle: 'University of Waterloo Women in Mathematics · Winter 2026',
             description: [

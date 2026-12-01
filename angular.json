@@ -23,6 +23,7 @@
             "tsConfig": "tsconfig.app.json",
             "aot": true,
             "assets": [
+              "src/goose.png",
               "src/turnip.png",
               "src/assets",
               "src/api",

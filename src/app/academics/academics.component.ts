@@ -162,6 +162,12 @@ export class AcademicsComponent implements OnInit {
 
     scholarships = [
         {
+            name: "Cheriton Graduate Scholarship",
+            sponsor: "University of Waterloo",
+            value: "$10000",
+            year: 2026
+        },
+        {
             name: "Canada Graduate Scholarship - Master's",
             sponsor: "NSERC",
             value: "$27000",
